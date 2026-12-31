@@ -1,0 +1,39 @@
+{
+  "name": "Your Name",
+  "location": "City, India",
+  "links": { "github": "https://github.com/your-handle", "linkedin": "https://www.linkedin.com/in/your-handle" },
+  "summaries": [
+    "Final-year data science student who builds automations and small data tools.",
+    "Student builder focused on AI workflows and go-to-market operations."
+  ],
+  "education": [
+    { "degree": "BCA (Data Science)", "school": "Your University", "years": "2024 - 2027" }
+  ],
+  "experiences": [
+    {
+      "id": "main-role",
+      "primary": true,
+      "title": "Intern",
+      "org": "Example Company",
+      "dates": "2026",
+      "bullets": [
+        { "text": "Built a scheduled workflow that cleaned and merged lead lists from three sources." },
+        { "text": "Wrote prompt templates and tested them on a fixed set of examples before use." }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "engine",
+      "name": "Internship engine",
+      "bullets": [
+        { "text": "Built a free daily pipeline in Google Apps Script that collects, filters and scores remote internships." }
+      ]
+    }
+  ],
+  "skills_line": "Python, SQL, Google Apps Script, Gemini API, Google Sheets",
+  "answers": {
+    "notice_period": "Available from January 2027",
+    "work_mode": "Remote"
+  }
+}
